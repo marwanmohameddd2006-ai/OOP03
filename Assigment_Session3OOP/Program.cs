@@ -44,6 +44,31 @@
                                  .Performance	Slightly slower — a lookup per call
             */
             #endregion
+
+            #region Q02
+            //QA
+            //Q: What is the purpose of the sealed keyword when applied to a class?
+
+            /*Ans:
+             * No other class can inherit from this class.
+             */
+          //============================================================================
+            //QB
+            //Q: What is the difference between a sealed class and a sealed method?
+
+            /*Ans:
+             * With a class: Using sealed prevents other classes from inheriting from that class
+             * With a method or property: Using sealed prevents that method or property from being overridden in a derived class
+             */
+         //=====================================================================================
+            //QC
+            //Q: Can a sealed method be overridden? Why?
+
+            /*Ans:
+             * Normally, a sealed method or property cannot be overridden because the purpose of sealed is to prevent further overriding in derived classes.
+             * However, if you use the (new) keyword with that method or property, you can hide the inherited member. This is called method hiding not overriding.
+             */
+            #endregion
             #endregion
         }
     }
